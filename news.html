@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="styles.css" />
+    <title>News - Asphalt 9</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header>
+      <div class="logo">ASPHALT 9: REJENS</div>
+      <nav>
+        <a href="home.html">HOME</a>
+        <a href="products.html">PRODUCTS</a>
+        <a class="active" href="news.html">NEWS</a>
+        <a href="event.html">EVENT</a>
+      </nav>
+      <button
+        class="subscription-button"
+        onclick="location.href='subscription.html'"
+      >
+        SUBSCRIPTION
+      </button>
+    </header>
+    <main>
+      <section id="news">
+        <div
+          class="news-item"
+          onclick="openModal('26.05.2024', 
+          '<p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Quis reiciendis esse maxime ducimus, quam minima voluptas, dolore eligendi ipsa alias necessitatibus eius quod aut corrupti nesciunt perspiciatis et delectus magni. </p> <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quibusdam, maiores tenetur molestiae alias optio quam deleniti veniam minima modi perferendis doloribus magnam repellat molestias facilis laboriosam. Eius nesciunt unde quia!</p>')"
+        >
+          <div class="foto"><img src="assets/news1.jpeg" /></div>
+          <div class="news-title"><span>GAMELOFT ID UPDATE AND MAINTENANCE NOTIFICATION</span></div>
+          <div class="news-detail">
+            We’re happy to announce we’re taking the next steps in our Gameloft ID release.
+          </div>
+        </div>
+        <div
+          class="news-item"
+          onclick="openModal('22.05.2024', '<p> Lorem ipsum dolor sit amet consectetur adipisicing elit. Error, ut sapiente voluptate velit nesciunt maxime dicta libero quibusdam voluptas rem voluptatibus sequi, nobis totam aliquid facilis voluptatum officiis ullam nisi? </p> <p> Lorem ipsum dolor sit amet consectetur adipisicing elit. Commodi fugit, recusandae perspiciatis consectetur at ad, dolore dolorem eum ullam quis corrupti deleniti dicta dolorum quaerat quod, fuga exercitationem veniam quas.</p>')"
+        >
+          <div class="foto"><img src="assets/news2.jpeg" /></div>
+          <div class="news-title"><span>SUPERCHARGED SUMMER  I & II SEASON PATCH NOTES</span></div>
+          <div class="news-detail">
+            Welcome to a Supercharged Summer! In this Update, you will experience 2 Supercharged Seasons before we launch the much-anticipated Asphalt Legends Unite.
+          </div>
+        </div>
+        <div
+          class="news-item"
+          onclick="openModal('16.04.2024', '<p> Lorem ipsum dolor sit amet consectetur adipisicing elit. Error, ut sapiente voluptate velit nesciunt maxime dicta libero quibusdam voluptas rem voluptatibus sequi, nobis totam aliquid facilis voluptatum officiis ullam nisi? </p> <p> Lorem ipsum dolor sit amet consectetur adipisicing elit. Commodi fugit, recusandae perspiciatis consectetur at ad, dolore dolorem eum ullam quis corrupti deleniti dicta dolorum quaerat quod, fuga exercitationem veniam quas.</p>')"
+        >
+          <div class="foto"><img src="assets/news3.jpeg" /></div>
+          <div class="news-title"><span>KOREAN FOOD FESTIVAL SPECIAL EVENT</span></div>
+          <div class="news-detail">
+            Hungry for some real racing? Join the Korean Food Festival Special Event and learn about Korean gastronomy while having fun and obtaining great rewards.
+          </div>
+        </div>
+      </section>
+    </main>
+    <div id="modal" class="modal">
+      <div class="modal-content">
+        <span class="close" onclick="closeModal()">&times;</span>
+        <h2 id="modal-title"></h2>
+        <div id="modal-body"></div>
+      </div>
+    </div>
+    <script src="modal.js"></script>
+    <footer>
+      <p><span class="high-red text-white">Copyright &copy; 2024</span></p>
+    </footer>
+  </body>
+</html>
